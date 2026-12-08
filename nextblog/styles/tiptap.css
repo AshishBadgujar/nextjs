@@ -1,0 +1,87 @@
+.tiptap > * + * {
+   margin-top: 0.75em;
+}
+
+.tiptap ol {
+   padding: 0 1rem;
+   list-style-type: decimal;
+}
+
+.tiptap ul {
+   padding: 0 1rem;
+   list-style-type: disc;
+}
+
+.tiptap h1 {
+   font-size: 2rem;
+   font-weight: 800;
+}
+
+.tiptap h2 {
+   font-size: 1.5rem;
+   font-weight: 800;
+}
+
+.tiptap h3 {
+   font-size: 1.25rem;
+   font-weight: 700;
+}
+
+.tiptap iframe {
+   width: 100% !important;
+   height: 380px !important;
+   border-radius: 0;
+}
+
+.tiptap code {
+   background-color: var(--hover);
+   color: var(--text);
+   padding: 0.15rem 0.35rem;
+   border-radius: 0;
+   font-size: 0.85em;
+}
+
+.tiptap pre {
+   background: var(--code-bg);
+   color: var(--code-text);
+   border: 1px solid var(--border);
+   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+   padding: 0.85rem 1rem;
+   border-radius: 0;
+   overflow-x: auto;
+}
+
+.tiptap pre code {
+   color: inherit;
+   padding: 0;
+   background: none;
+   font-size: 0.85rem;
+}
+
+.tiptap blockquote {
+   padding-left: 1rem;
+   border-left: 3px solid var(--text);
+   font-style: italic;
+   color: var(--muted-strong);
+}
+
+.tiptap hr {
+   border: none;
+   border-top: 2px solid var(--border);
+   margin: 2rem 0;
+}
+
+.tiptap a {
+   color: var(--text);
+   text-decoration: underline;
+   text-underline-offset: 2px;
+   cursor: pointer;
+}
+
+.tiptap .is-editor-empty:first-child::before {
+   color: var(--placeholder);
+   content: attr(data-placeholder);
+   float: left;
+   height: 0;
+   pointer-events: none;
+}
